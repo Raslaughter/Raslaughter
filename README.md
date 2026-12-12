@@ -1,16 +1,13 @@
-## Hi there 👋
+## Ruth Slaughter
 
-<!--
-**Raslaughter/Raslaughter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science student at UT Arlington (May 2027), minor in Business Administration.
+I have 4+ years of accounts receivable experience with Oracle E-Business Suite and Tableau reports.
 
-Here are some ideas to get you started:
+**Tools:** SQL, Tableau, Excel, Python (basic)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- Police line-of-duty deaths, 1960-2022 (team capstone)
+- Bank customer churn prediction
+- SQL queries on a movie database
+
+**Contact:** linkedin.com/in/ruth-slaughter
